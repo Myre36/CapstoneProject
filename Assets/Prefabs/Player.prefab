@@ -197,6 +197,7 @@ MonoBehaviour:
   runSpeed: 10
   drag: 4
   orientation: {fileID: 7784582118272159793}
+  anim: {fileID: 1106070437441909348}
   playerHeight: 2
   whatIsGround:
     serializedVersion: 2
@@ -304,7 +305,7 @@ Animator:
   m_Controller: {fileID: 9100000, guid: 1b79a8078f22f90449b2dceb657281ad, type: 2}
   m_CullingMode: 0
   m_UpdateMode: 0
-  m_ApplyRootMotion: 0
+  m_ApplyRootMotion: 1
   m_LinearVelocityBlending: 0
   m_StabilizeFeet: 0
   m_AnimatePhysics: 0

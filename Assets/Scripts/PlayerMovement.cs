@@ -18,6 +18,8 @@ public class PlayerMovement : MonoBehaviour
     private Vector3 movementDirection;
     //A refrence to the rigidbody
     private Rigidbody rb;
+    //Refrence to the animator
+    public Animator anim;
 
     //The player's height, used for ground checks
     public float playerHeight;
@@ -43,6 +45,7 @@ public class PlayerMovement : MonoBehaviour
 
     public enum MovementState
     {
+        idle,
         walking,
         running,
         inAir
@@ -111,17 +114,32 @@ public class PlayerMovement : MonoBehaviour
         bool isRunning = runAction.action.IsPressed();
 
         //If the player is running
-        if (onGround && isRunning)
+        if (onGround && moveInput != Vector2.zero && isRunning)
         {
             state = MovementState.running;
             movementSpeed = runSpeed;
+            anim.SetBool("isIdle", false);
+            anim.SetBool("isWalking", false);
+            anim.SetBool("isRunning", true);
         }
         //If the player is walking
-        else if (onGround)
+        else if (onGround && moveInput != Vector2.zero)
         {
             state = MovementState.walking;
 
             movementSpeed = walkSpeed;
+            anim.SetBool("isIdle", false);
+            anim.SetBool("isRunning", false);
+            anim.SetBool("isWalking", true);
+        }
+        else if(onGround && moveInput == Vector2.zero)
+        {
+            state = MovementState.idle;
+            movementSpeed = walkSpeed;
+
+            anim.SetBool("isRunning", false);
+            anim.SetBool("isWalking", false);
+            anim.SetBool("isIdle", true);
         }
         //If the player is in the air
         else
