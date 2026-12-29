@@ -131,14 +131,14 @@ public class CameraScript : MonoBehaviour
         cinCam.Lens.FieldOfView = 45;
         cinCam.LookAt = aimingLookAt;
 
-        orbitFollow.Orbits.Top.Height = 5;
-        orbitFollow.Orbits.Top.Radius = 3;
+        //orbitFollow.Orbits.Top.Height = 5;
+        //orbitFollow.Orbits.Top.Radius = 3;
 
-        orbitFollow.Orbits.Center.Height = 3;
-        orbitFollow.Orbits.Center.Radius = 5;
+        //orbitFollow.Orbits.Center.Height = 3;
+        //orbitFollow.Orbits.Center.Radius = 5;
 
-        orbitFollow.Orbits.Bottom.Height = -2;
-        orbitFollow.Orbits.Bottom.Radius = 3;
+        //orbitFollow.Orbits.Bottom.Height = -2;
+        //orbitFollow.Orbits.Bottom.Radius = 3;
 
         rotComposer.Composition.ScreenPosition.y = -0.45f;
     }
@@ -148,16 +148,16 @@ public class CameraScript : MonoBehaviour
         currentStyle = CameraStyle.Walking;
 
         cinCam.Lens.FieldOfView = 50;
-        cinCam.LookAt = player;
+        //cinCam.LookAt = player;
 
-        orbitFollow.Orbits.Top.Height = 6;
-        orbitFollow.Orbits.Top.Radius = 3;
+        //orbitFollow.Orbits.Top.Height = 6;
+        //orbitFollow.Orbits.Top.Radius = 3;
 
-        orbitFollow.Orbits.Center.Height = 2;
-        orbitFollow.Orbits.Center.Radius = 4;
+        //orbitFollow.Orbits.Center.Height = 2;
+        //orbitFollow.Orbits.Center.Radius = 4;
 
-        orbitFollow.Orbits.Bottom.Height = 0;
-        orbitFollow.Orbits.Bottom.Radius = 3;
+        //orbitFollow.Orbits.Bottom.Height = 0;
+        //orbitFollow.Orbits.Bottom.Radius = 3;
 
         rotComposer.Composition.ScreenPosition.y = 0;
     }

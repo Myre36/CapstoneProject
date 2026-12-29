@@ -319,8 +319,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 330585543}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.052577294, y: 0.0000000043856763, z: -2.3090635e-10, w: 0.9986169}
-  m_LocalPosition: {x: -3.041394, y: 3.053529, z: -3.127843}
+  m_LocalRotation: {x: 0.002301524, y: 0.0000000021041302, z: -4.8427187e-12, w: 0.9999974}
+  m_LocalPosition: {x: -2.741394, y: 2.121341, z: -0.17132032}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -744,7 +744,7 @@ MonoBehaviour:
       Size: {x: 0.8, y: 0.8}
       Offset: {x: 0, y: 0}
   CenterOnActivate: 1
-  TargetOffset: {x: 0, y: 1, z: 0}
+  TargetOffset: {x: 0, y: 0, z: 0}
   Damping: {x: 0.5, y: 0.5}
   Lookahead:
     Enabled: 0
@@ -763,7 +763,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3b5d7c088409d9a40b7b09aa707777f8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Unity.Cinemachine::Unity.Cinemachine.CinemachineOrbitalFollow
-  TargetOffset: {x: 0, y: 0, z: 0}
+  TargetOffset: {x: 0.3, y: 0, z: 0}
   TrackerSettings:
     BindingMode: 4
     PositionDamping: {x: 1, y: 1, z: 1}
@@ -771,17 +771,17 @@ MonoBehaviour:
     RotationDamping: {x: 1, y: 1, z: 1}
     QuaternionDamping: 1
   OrbitStyle: 0
-  Radius: 5
+  Radius: 1.9
   Orbits:
     Top:
-      Radius: 2
-      Height: 5
+      Radius: 3
+      Height: 6
     Center:
       Radius: 4
-      Height: 2.25
+      Height: 2
     Bottom:
-      Radius: 2.5
-      Height: 0.1
+      Radius: 3
+      Height: 0
     SplineCurvature: 0.5
   RecenteringTarget: 2
   HorizontalAxis:
@@ -835,8 +835,8 @@ MonoBehaviour:
   m_LegacyPriority: 0
   Target:
     TrackingTarget: {fileID: 2044799127}
-    LookAtTarget: {fileID: 0}
-    CustomLookAtTarget: 0
+    LookAtTarget: {fileID: 1430959053}
+    CustomLookAtTarget: 1
   Lens:
     FieldOfView: 50
     OrthographicSize: 5
@@ -865,13 +865,18 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 857524751}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.05257729, y: 0.000000004385214, z: -2.2213577e-10, w: 0.9986169}
-  m_LocalPosition: {x: -3.041394, y: 3.053529, z: -3.127843}
+  m_LocalRotation: {x: 0.0023015237, y: 0.0000000021040651, z: 2.3393053e-11, w: 0.9999974}
+  m_LocalPosition: {x: -2.741394, y: 2.121341, z: -0.17132032}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!4 &1430959053 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 6968971446133650991, guid: 3e86245d3f6771545b37a4effe56d389, type: 3}
+  m_PrefabInstance: {fileID: 2044799126}
+  m_PrefabAsset: {fileID: 0}
 --- !u!4 &1933426014 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 7784582118272159793, guid: 3e86245d3f6771545b37a4effe56d389, type: 3}
@@ -923,6 +928,18 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6512244825298165467, guid: 3e86245d3f6771545b37a4effe56d389, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6968971446133650991, guid: 3e86245d3f6771545b37a4effe56d389, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0.3
+      objectReference: {fileID: 0}
+    - target: {fileID: 6968971446133650991, guid: 3e86245d3f6771545b37a4effe56d389, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.563
+      objectReference: {fileID: 0}
+    - target: {fileID: 6968971446133650991, guid: 3e86245d3f6771545b37a4effe56d389, type: 3}
+      propertyPath: m_LocalPosition.z
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8547690113730233328, guid: 3e86245d3f6771545b37a4effe56d389, type: 3}
