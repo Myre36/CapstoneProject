@@ -99,20 +99,8 @@ public class CameraScript : MonoBehaviour
             //When the player is pressing an input key
             if (inputDirection != Vector3.zero)
             {
-                if (moveInput.y >= 0)
-                {
-                    //Smoothly rotates the player body in the direction of the input
-                    playerBody.forward = Vector3.Slerp(playerBody.forward, inputDirection.normalized, Time.deltaTime * rotationSpeed);
-                }
-                else
-                {
-                    //Calculates the camera's forward
-                    Vector3 aimingLookDirection = aimingLookAt.position - new Vector3(transform.position.x, aimingLookAt.position.y, transform.position.z);
-                    //Sets the orientation's forward to be the same as the camera's
-                    orientation.forward = aimingLookDirection.normalized;
-
-                    playerBody.forward = Vector3.Slerp(playerBody.forward, aimingLookDirection.normalized, Time.deltaTime * rotationSpeed);
-                }
+                //Smoothly rotates the player body in the direction of the input
+                playerBody.forward = Vector3.Slerp(playerBody.forward, inputDirection.normalized, Time.deltaTime * rotationSpeed);
             }
         }
         else if (currentStyle == CameraStyle.Aiming)
