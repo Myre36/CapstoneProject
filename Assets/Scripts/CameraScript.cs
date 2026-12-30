@@ -27,6 +27,8 @@ public class CameraScript : MonoBehaviour
 
     //The look at point of the aiming camera
     public Transform aimingLookAt;
+    //The look at point of the normal camera
+    public Transform normalLookAt;
 
     private Vector2 moveInput;
 
@@ -148,6 +150,7 @@ public class CameraScript : MonoBehaviour
         currentStyle = CameraStyle.Walking;
 
         cinCam.Lens.FieldOfView = 50;
+        cinCam.LookAt = normalLookAt;
         //cinCam.LookAt = player;
 
         //orbitFollow.Orbits.Top.Height = 6;
